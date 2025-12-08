@@ -747,3 +747,4 @@
 - [2025-12-07 20:02:17 #5] working note #600: check flow and clean up loose ends
 - [2025-12-07 21:03:42 #6] working note #562: check flow and clean up loose ends
 - [2025-12-07 21:55:27 #8] working note #903: check flow and clean up loose ends
+- [2025-12-08 07:59:18 #1] working note #250: check flow and clean up loose ends
