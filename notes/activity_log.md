@@ -713,3 +713,4 @@
 - [2026-03-11 20:18:13 #24] working note #864: check flow and clean up loose ends
 - [2026-03-11 20:56:31 #25] working note #896: check flow and clean up loose ends
 - [2026-03-11 21:28:39 #26] working note #874: check flow and clean up loose ends
+- [2026-03-11 21:31:49 #27] working note #750: check flow and clean up loose ends
