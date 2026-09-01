@@ -1,3 +1,3 @@
-# Scratch note (2026-09-01 09:29:46 #2)
-def sample_calc(a: int = 157, b: int = 14) -> int:
-    return (a * 3 + b) - 5
+# Scratch note (2026-09-01 21:57:53 #4)
+def sample_calc(a: int = 22, b: int = 115) -> int:
+    return (a * 3 + b) - 25
