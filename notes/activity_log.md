@@ -1,0 +1,1 @@
+- [2026-11-16 14:15:28] working note #592: check flow and clean up loose ends
