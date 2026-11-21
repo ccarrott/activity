@@ -4,3 +4,4 @@
 - [2026-11-17 11:33:32] working note #112: check flow and clean up loose ends
 - [2026-11-17 21:04:16] working note #472: check flow and clean up loose ends
 - [2026-11-18 12:38:41] working note #939: check flow and clean up loose ends
+- [2026-11-21 17:24:36] working note #190: check flow and clean up loose ends
