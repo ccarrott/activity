@@ -1,0 +1,42 @@
+name: Daily Activity
+
+on:
+  schedule:
+    # Runs once daily at 18:00 UTC (20:00 SAST). GitHub cron uses UTC.
+    - cron: "0 18 * * *"
+  workflow_dispatch: {} # Allows manual "Run workflow" button in Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate daily commits
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git config user.name "${GITHUB_ACTOR}"
+          git config user.email "${GITHUB_ACTOR_ID}+${GITHUB_ACTOR}@users.noreply.github.com"
+
+          COUNT=$((RANDOM % 36 + 5)) # 5..40 inclusive
+          DATE_UTC=$(date -u +%Y-%m-%d)
+          echo "Creating $COUNT commits for $DATE_UTC"
+
+          for i in $(seq 1 "$COUNT"); do
+            HOUR=$(printf "%02d" $((RANDOM % 14 + 8)))   # 08..21 UTC
+            MIN=$(printf "%02d" $((RANDOM % 60)))
+            SEC=$(printf "%02d" $((RANDOM % 60)))
+            TS="${DATE_UTC}T${HOUR}:${MIN}:${SEC}Z"
+
+            GIT_AUTHOR_DATE="$TS" GIT_COMMITTER_DATE="$TS" \
+              git commit --allow-empty -m "activity: ${DATE_UTC} (${i}/${COUNT})"
+          done
+
+      - name: Push
+        run: git push
